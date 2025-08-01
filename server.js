@@ -89,5 +89,5 @@ app.get('/search', (req, res) => {
 
 // Start server
 app.listen(PORT, () => {
-    console.log(`📚 Book API is running at http://localhost:${PORT}`);
+    console.log(`Book API is running at http://localhost:${PORT}`);
 });
